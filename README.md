@@ -1,31 +1,42 @@
-Merhaba, Ben Yusuf Alperen Sekitaş 
-Sakarya Üniversitesi Bilişim Sistemleri Mühendisliği 2. sınıf öğrencisiyim. Teknolojik sistemleri analiz etme, optimize etme ve yerli mühendislik vizyonuna katkı sağlama hedefiyle kendimi geliştiriyorum.
+Merhaba, ben Yusuf Alperen Sekitaş
 
-Disiplinli çalışma prensibini hayatımın merkezine koyan, sorumluluk bilinci yüksek ve dinamik çalışma ortamlarına hızla uyum sağlayan bir mühendis adayıyım.
+Sakarya Üniversitesi Bilişim Sistemleri Mühendisliği 3. sınıf öğrencisiyim. Yazılım geliştirme, veri bilimi, yapay zekâ, siber güvenlik ve kurumsal bilişim sistemleri alanlarında kendimi geliştiriyorum.
 
-🛠 Teknik Yetkinlikler
-Programlama Dilleri: C++, C# ve Python dillerinde algoritma geliştirme ve yazılım temelleri üzerine yetkinlik sahibiyim.
+Üniversite eğitimimin yanı sıra farklı eğitim programlarına katılarak teknik bilgi birikimimi artırmaya ve öğrendiklerimi projeler üzerinde uygulamaya çalışıyorum. Araştırmaya, yeni teknolojiler öğrenmeye ve karşılaştığım problemlere çözüm üretmeye önem veriyorum.
 
-Kurumsal Sistemler & Yapay Zeka: SAP MM modülü süreçlerine hakimim ve Üretken Yapay Zeka (Generative AI) teknolojilerini projelerime entegre etmeye odaklanıyorum.
+Disiplinli çalışmaya, sorumluluk almaya ve ekip içerisinde kendimi geliştirmeye açık bir mühendis adayıyım.
 
+Teknik Yetkinlikler
 
-Yabancı Dil: Teknik dökümantasyon takibi ve global iletişim için B1 seviyesinde İngilizce yetkinliğine sahibim.
+* Programlama Dilleri: Python, C++, C#
+* Web Teknolojileri: HTML, CSS, JavaScript, ASP.NET Core MVC
+* Veri Tabanı ve Veri Entegrasyonu: SQL, Microsoft SQL Server, SSIS
+* Kurumsal Bilişim Sistemleri: SAP MM, ERP
+* Nesne Yönelimli Programlama ve Veri Yapıları
+* Bilgisayar Ağları
+* Üretken Yapay Zekâ
 
-* Sertifikalar ve Başarılar
-Python - Software Development Essentials (42 Saat): Yazılım geliştirme süreçlerini kapsayan yoğun eğitim programı.
+Eğitimler ve Sertifikalar
 
+* Python – Software Development Essentials (42 Saat)
+* SAP MM – Malzeme Yönetimi: SAP Eğitim & Akademi
+* Üretken Yapay Zekâya Giriş: BTK Akademi
+* Genel İngilizce B1: Sakarya Üniversitesi SAÜSEM
 
-Genel İngilizce B1 Seviyesi: Sakarya Üniversitesi SAÜSEM onaylı dil yeterliliği.
+Yabancı Dil
 
+* Türkçe – Ana dil
+* İngilizce – B1
 
-Üretken Yapay Zekâya Giriş: BTK Akademi bünyesinde tamamlanan uzmanlık eğitimi.
+Kariyer Hedefim
 
-SAP MM Katılım Belgesi: SAP Eğitim & Akademi tarafından verilen lojistik ve malzeme yönetimi sertifikası.
+Kariyerimi yazılım geliştirme ve bilişim teknolojileri alanında şekillendirmeyi, farklı disiplinlerde edindiğim mühendislik bilgilerini gerçek projelerde kullanmayı hedefliyorum.
 
-** Kariyer Hedefi
-Milli Teknoloji Hamlesi vizyonu doğrultusunda, savunma sanayii ve otonom sistemler gibi kritik alanlarda sorumluluk alarak, teorik mühendislik bilgilerimi yüksek disiplinli projelerle pratik tecrübeye dönüştürmeyi amaçlıyorum.
+Özellikle savunma sanayii, yapay zekâ, siber güvenlik ve kurumsal bilişim sistemleri alanlarına ilgi duyuyorum. Türkiye’nin teknolojik gelişimine katkı sağlayan projelerde yer almak ve mesleki açıdan kendimi sürekli geliştirmek önceliklerim arasında.
 
-*** İletişim
-E-posta: sekitasy.06@gmail.com
+Bu GitHub profilinde üniversite eğitimim boyunca gerçekleştirdiğim çalışmaları, bireysel projelerimi ve öğrenme sürecimde geliştirdiğim uygulamaları paylaşıyorum.
 
-LinkedIn: www.linkedin.com/in/yusuf-alperen-sekitaş-61694a267
+İletişim
+
+* E-posta: sekitasy.06@gmail.com
+* LinkedIn: www.linkedin.com/in/yusuf-alperen-sekitaş-61694a267
